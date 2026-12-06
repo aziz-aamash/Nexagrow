@@ -279,6 +279,52 @@ select.input option { background: #0e1c36; }
 .wa-tip { position: absolute; right: 80px; top: 50%; transform: translateY(-50%); white-space: nowrap; padding: 10px 16px; border-radius: 14px; background: #fff; color: #08101f; font-weight: 600; font-size: 0.9rem; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
 .wa-tip::after { content: ''; position: absolute; right: -6px; top: 50%; width: 12px; height: 12px; background: #fff; transform: translateY(-50%) rotate(45deg); }
 
+/* Who we help */
+.ind-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+.ind { --c: var(--cyan); display: flex; flex-direction: column; gap: 10px; padding: 30px 26px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); backdrop-filter: blur(12px); transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s; }
+.ind:hover { transform: translateY(-6px); border-color: var(--c); box-shadow: 0 0 36px color-mix(in srgb, var(--c) 28%, transparent); }
+.ind-ico { width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center; font-size: 1.7rem; background: color-mix(in srgb, var(--c) 16%, transparent); border: 1px solid color-mix(in srgb, var(--c) 40%, transparent); margin-bottom: 6px; }
+.ind h3 { font-size: 1.2rem; }
+.ind p { color: var(--muted); font-size: 0.95rem; }
+.ind-proof { font-size: 0.86rem; color: #8ff0cf; background: rgba(34,230,168,0.1); border: 1px solid rgba(34,230,168,0.3); padding: 8px 12px; border-radius: 12px; }
+.ind-link { margin-top: auto; padding-top: 8px; font-weight: 600; color: var(--c); }
+.ind-link:hover { text-decoration: underline; }
+
+/* Pricing */
+.price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+.price { position: relative; display: flex; flex-direction: column; padding: 34px 28px 30px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); backdrop-filter: blur(12px); }
+.price.popular { border-color: var(--green); box-shadow: 0 0 50px rgba(34,230,168,0.18); background: linear-gradient(165deg, rgba(34,230,168,0.12), rgba(47,124,240,0.08) 55%, var(--card)); }
+.price-tag { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); padding: 6px 16px; border-radius: 999px; background: var(--grad); color: #04101f; font-size: 0.78rem; font-weight: 700; white-space: nowrap; }
+.price h3 { font-size: 1.3rem; }
+.price-for { color: var(--muted); font-size: 0.92rem; margin-top: 6px; min-height: 2.8em; }
+.price-amt { margin: 18px 0 20px; }
+.price-amt b { font-size: 2.3rem; letter-spacing: -0.02em; }
+.price-amt small { color: var(--muted); font-size: 0.9rem; }
+.price ul { list-style: none; display: grid; gap: 11px; margin-bottom: 28px; }
+.price li { position: relative; padding-left: 28px; color: #c4d2ec; font-size: 0.95rem; }
+.price li::before { content: '✓'; position: absolute; left: 0; top: 0; width: 19px; height: 19px; border-radius: 50%; display: grid; place-items: center; font-size: 0.7rem; font-weight: 700; background: rgba(34,230,168,0.16); color: var(--green); }
+.price .btn { margin-top: auto; width: 100%; }
+.price-extra { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin-top: 30px; color: var(--muted); font-size: 0.95rem; text-align: center; }
+.price-extra b { color: var(--text); }
+
+/* About */
+.about-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 50px; align-items: center; }
+.about-h { font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.12; letter-spacing: -0.02em; margin: 18px 0 18px; }
+.about-p { color: var(--muted); font-size: 1.04rem; margin-bottom: 16px; }
+.about-p b { color: var(--text); }
+.about-grid .btn { margin-top: 10px; }
+.about-points { display: grid; gap: 16px; }
+.about-points .why { margin: 0; }
+
+@media (max-width: 980px) {
+  .price-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+  .price-for { min-height: 0; }
+  .about-grid { grid-template-columns: 1fr; gap: 34px; }
+}
+@media (max-width: 560px) {
+  .about-grid .btn { width: 100%; font-size: 0.92rem; padding: 14px 18px; }
+}
+
 /* Responsive */
 @media (max-width: 980px) {
   .hero-grid, .rev-layout, .contact-grid { grid-template-columns: 1fr; }

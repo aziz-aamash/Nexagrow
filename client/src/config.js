@@ -9,8 +9,11 @@ export const COMPANY = {
   whatsappMessage: 'Hi NexaGrow! I would like to discuss a website project.',
 };
 
+export const waLink = (msg = COMPANY.whatsappMessage) =>
+  `https://wa.me/${COMPANY.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+
 export const LINKS = {
-  whatsapp: `https://wa.me/${COMPANY.whatsappNumber}?text=${encodeURIComponent(COMPANY.whatsappMessage)}`,
+  whatsapp: waLink(),
   email: `mailto:${COMPANY.email}`,
   instagram: `https://www.instagram.com/${COMPANY.instagramId}`,
   tiktok: `https://www.tiktok.com/@${COMPANY.tiktokId}`,
