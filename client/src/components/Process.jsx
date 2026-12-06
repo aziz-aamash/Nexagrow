@@ -4,7 +4,7 @@ import { Bolt, Shield, Phone2, Search, Support, Palette } from './Icons.jsx';
 const steps = [
   ['01', 'Discover', 'We learn about your business, goals and audience, then agree on scope and timeline.'],
   ['02', 'Design', 'Modern, on-brand layouts and prototypes you approve before any code is written.'],
-  ['03', 'Develop', 'Clean, scalable code with the MERN stack, tested on every screen size.'],
+  ['03', 'Develop', 'Clean, scalable code with React and Node.js, tested on every screen size.'],
   ['04', 'Launch & Grow', 'We deploy, optimize for speed and SEO, and stay on hand as you grow.'],
 ];
 

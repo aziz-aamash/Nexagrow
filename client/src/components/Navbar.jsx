@@ -6,9 +6,9 @@ import { LINKS } from '../config';
 const items = [
   ['home', 'Home'],
   ['services', 'Services'],
-  ['process', 'Process'],
-  ['projects', 'Projects'],
-  ['reviews', 'Reviews'],
+  ['projects', 'Work'],
+  ['pricing', 'Pricing'],
+  ['about', 'About'],
   ['contact', 'Contact'],
 ];
 

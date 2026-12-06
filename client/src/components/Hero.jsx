@@ -34,7 +34,7 @@ const lines = [
   [['tk-c', '// nexagrow.config.js']],
   [['tk-k', 'const '], ['tk-f', 'project'], ['', ' = {']],
   [['', '  type: '], ['tk-s', "'full-stack'"], ['', ',']],
-  [['', '  stack: ['], ['tk-s', "'MongoDB'"], ['', ', '], ['tk-s', "'Express'"], ['', ',']],
+  [['', '  stack: ['], ['tk-s', "'PostgreSQL'"], ['', ', '], ['tk-s', "'Express'"], ['', ',']],
   [['', '          '], ['tk-s', "'React'"], ['', ', '], ['tk-s', "'Node'"], ['', '],']],
   [['', '  speed: '], ['tk-n', '100'], ['', ',  '], ['tk-c', '// lighthouse']],
   [['', '  responsive: '], ['tk-p', 'true']],
@@ -89,11 +89,11 @@ export default function Hero() {
             <span className="typed">{typed}</span>
           </motion.h1>
           <motion.p className="lead" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6, duration: 0.8 }}>
-            NexaGrow designs and develops fast, beautiful, conversion-focused websites and web applications that help businesses win clients online.
+            NexaGrow builds fast, mobile-friendly websites and custom systems for schools, clinics and shops in Multan and across Pakistan.
           </motion.p>
           <motion.div className="hero-actions" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.75, duration: 0.8 }}>
-            <button className="btn btn-primary" onClick={() => go('contact')}>Start Your Project <Arrow width="20" height="20" /></button>
-            <button className="btn btn-ghost" onClick={() => go('projects')}>View Our Work</button>
+            <button className="btn btn-primary" onClick={() => go('projects')}>See Our Work <Arrow width="20" height="20" /></button>
+            <button className="btn btn-ghost" onClick={() => go('pricing')}>See Prices</button>
           </motion.div>
           <motion.div className="hero-badges" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1 }}>
             <div><Bolt width="20" height="20" /> Lightning fast</div>
@@ -104,7 +104,7 @@ export default function Hero() {
         <motion.div className="hero-visual" initial={{ opacity: 0, x: 80, rotateY: -20 }} animate={{ opacity: 1, x: 0, rotateY: 0 }} transition={{ delay: 0.8, duration: 1, ease: [0.22, 1, 0.36, 1] }}>
           <CodeWindow />
           <div className="float-chip a"><span className="chip-dot" style={{ color: '#22e6a8' }} /> React + Node.js</div>
-          <div className="float-chip b"><span className="chip-dot" style={{ color: '#2f7cf0' }} /> MongoDB Ready</div>
+          <div className="float-chip b"><span className="chip-dot" style={{ color: '#2f7cf0' }} /> Made in Multan</div>
           <div className="float-chip c"><span className="chip-dot" style={{ color: '#7c2be8' }} /> SEO Optimized</div>
         </motion.div>
       </div>

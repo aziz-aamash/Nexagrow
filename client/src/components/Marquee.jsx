@@ -1,4 +1,4 @@
-const tech = ['React', 'Node.js', 'Express', 'MongoDB', 'Next.js', 'TypeScript', 'Tailwind CSS', 'REST APIs', 'Shopify', 'WordPress', 'Figma', 'SEO', 'Stripe', 'Firebase'];
+const tech = ['React', 'Node.js', 'Express', 'MongoDB', 'PostgreSQL', 'Next.js', 'TypeScript', 'Tailwind CSS', 'REST APIs', 'Shopify', 'WordPress', 'Figma', 'SEO', 'Stripe', 'Firebase'];
 
 export default function Marquee() {
   // Two identical halves so translateX(-50%) loops seamlessly

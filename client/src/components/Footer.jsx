@@ -15,7 +15,7 @@ export default function Footer() {
               <span className="logo-mark"><Logo /></span>
               <span>Nexa<span className="gradient-text">Grow</span></span>
             </a>
-            <p>We design and build fast, modern websites and web apps that help businesses grow online.</p>
+            <p>Websites, online stores and school systems for businesses in Multan and across Pakistan.</p>
             <div className="socials">
               <a className="soc" href={LINKS.whatsapp} target="_blank" rel="noreferrer" aria-label="WhatsApp"><WhatsApp width="22" height="22" /></a>
               <a className="soc" href={LINKS.instagram} target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram width="22" height="22" /></a>
@@ -26,8 +26,8 @@ export default function Footer() {
           <div>
             <h5>Quick links</h5>
             <ul>
-              {['services', 'process', 'projects', 'reviews', 'contact'].map((id) => (
-                <li key={id}><a href={`#${id}`} onClick={go(id)} style={{ textTransform: 'capitalize' }}>{id}</a></li>
+              {[['services', 'Services'], ['projects', 'Our work'], ['pricing', 'Pricing'], ['about', 'About'], ['contact', 'Contact']].map(([id, label]) => (
+                <li key={id}><a href={`#${id}`} onClick={go(id)}>{label}</a></li>
               ))}
             </ul>
           </div>
@@ -41,7 +41,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="copy">© {new Date().getFullYear()} NexaGrow. All rights reserved.</div>
+        <div className="copy">© {new Date().getFullYear()} NexaGrow · Multan, Pakistan. All rights reserved.</div>
       </div>
     </footer>
   );

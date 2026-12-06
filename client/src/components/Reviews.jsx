@@ -9,6 +9,7 @@ const ago = (d) =>
 
 export default function Reviews() {
   const [data, setData] = useState({ reviews: [], count: 0, average: 0 });
+  const [loaded, setLoaded] = useState(false);
   const [form, setForm] = useState({ name: '', rating: 0, message: '' });
   const [hover, setHover] = useState(0);
   const [state, setState] = useState({ busy: false, ok: '', err: '' });
@@ -17,7 +18,8 @@ export default function Reviews() {
     api
       .get('/reviews')
       .then((r) => setData(r.data))
-      .catch(() => {});
+      .catch(() => {})
+      .finally(() => setLoaded(true));
 
   useEffect(() => {
     load();
@@ -40,6 +42,9 @@ export default function Reviews() {
       setState({ busy: false, ok: '', err: errMsg(er) });
     }
   };
+
+  // Hidden until there is at least one real review, so visitors never see an empty section.
+  if (!loaded || !data.count) return null;
 
   return (
     <section id="reviews" className="section">
